@@ -1,37 +1,32 @@
-![Alan Pak — Economic Geography, Compensation Analysis and Organizational Diagnostics](assets/alan-banner.svg)
+![Alan Pak — Economic Geography, Organizational Development and Compensation Analysis](assets/alan-banner.svg)
 
-I work across **economic geography, compensation analysis, organizational diagnostics and HR tooling**. At Moonshot AI, I focus on organizational research, compensation data and internal diagnostic tools.
+[Work & writing](#selected-work-and-writing) · [How I think](#how-i-think) · [Experience](#experience)
 
-Previously, I worked in HR consulting at WTW and Mercer, and in HR practice at Tencent and ByteDance. My experience covers compensation research, job evaluation, organizational diagnostics, organizational mapping and data analysis.
+I am a master’s student in **Human Geography at Peking University**, currently working at **Moonshot AI** on organizational development, compensation analysis and management research.
 
-### Selected projects
+Previously, I worked in HR consulting at WTW and Mercer, and in HR practice at Tencent and ByteDance. I am interested in how organizations divide work, assess and reward people, and how research and data can support better decisions.
 
-<table>
-  <tr>
-    <td width="33.33%" valign="top">
-      <img src="assets/talent-radar-social.svg" alt="Talent Radar">
-      <p>A research workspace for organizational and talent intelligence, supporting continuous updates, search and analysis.</p>
-    </td>
-    <td width="33.33%" valign="top">
-      <img src="assets/interview-agent-social.svg" alt="Interview Agent">
-      <p>An agent workflow for structuring interview materials, reviewing evidence and calibrating assessments.</p>
-    </td>
-    <td width="33.33%" valign="top">
-      <img src="assets/compensation-social.svg" alt="Compensation Analytics">
-      <p>An analytical system for consistent compensation comparison and internal diagnostics.</p>
-    </td>
-  </tr>
-</table>
+<p>
+  <a href="https://www.linkedin.com/in/alanpak"><img src="assets/button-linkedin.svg" alt="LinkedIn"></a>
+  <a href="mailto:tszhampak@icloud.com"><img src="assets/button-email.svg" alt="Email Alan Pak"></a>
+</p>
 
-### Scope and approach
+### Selected work and writing
 
-- **Define the use case first.** Clarify the user, decision and intended output before selecting data or technology.
-- **Preserve evidence and definitions.** Retain source materials, metric definitions, missing states and review steps.
-- **Separate responsibilities.** Programs handle repetitive processing, models assist with analysis, and people remain responsible for decisions.
+- **Compensation Analytics** — A system for market compensation search, comparison, visualization and internal equity analysis, with clear metric definitions and traceable calculations.
+- **Grade and Tenure Research** — A case-based study of why tenure cannot independently explain grade or promotion speed.
+- **Organization and Management Research** — Research on organizational structures, role design, performance, compensation and management practice.
+- **A Practical Guide to Human Resource Management** — A continuously updated guide combining established methods, consulting frameworks and lessons from practice.
+
+### How I think
+
+- **Define before comparing.** Align concepts, roles and metric definitions before drawing conclusions.
+- **Keep evidence reviewable.** Preserve sources, samples, calculations and missing states.
+- **Use systems for context, not substitution.** Tools assist with analysis; people remain responsible for judgment.
 
 ### Experience
 
-- **Moonshot AI (Kimi)** — Frontier Enterprise Team, Organizational Research & HR Tooling · 2026—Present
+- **Moonshot AI (Kimi)** — Frontier Enterprise Team, Organizational Development, Compensation & Management Research · 2026—Present
 - **Willis Towers Watson (WTW)** — Reward, Data & Intelligence, HR Consulting · 2025—2026
 - **Mercer (China) Co., Ltd.** — Human Capital Consulting Intern · 2023—2024
 - **Tencent Technology (Shenzhen) Co., Ltd.** — S3 Business Group, HR Intern · 2023
@@ -39,9 +34,7 @@ Previously, I worked in HR consulting at WTW and Mercer, and in HR practice at T
 
 Education: **Peking University**, Human Geography · **Shandong University**, Business Administration
 
-### Current directions
-
-`Economic Geography` `Compensation Analysis` `Organizational Diagnostics` `Agent Workflows` `Data Products`
+Outside work: **drums, music, swimming, languages and an ongoing interest in places and regional differences**.
 
 Personal site: **alanpak.hk** · LinkedIn: **in/alanpak**  
 Personal email: **tszhampak@icloud.com** · School email: **alanpak@stu.pku.edu.cn**
@@ -50,23 +43,20 @@ Personal email: **tszhampak@icloud.com** · School email: **alanpak@stu.pku.edu.
 <summary><strong>中文介绍</strong></summary>
 <br>
 
-我目前专注于**经济地理、薪酬分析、组织诊断与 HR 工具建设**。在 Moonshot AI 从事组织研究、薪酬数据与内部诊断工具建设。
+我目前在北京大学攻读**人文地理学硕士**，同时在 Moonshot AI 从事**组织发展、薪酬分析与管理研究**相关工作。
 
 此前在 WTW 韦莱韬悦、Mercer 美世从事人力资本咨询，在腾讯、字节跳动参与人力资源实践，工作覆盖薪酬调研、岗位评估、组织诊断、组织 Mapping 和数据分析。
 
-**主要项目**
+**工作与产出**
 
-- **人才雷达**：面向组织与人才研究的信息与分析工作台，支持持续更新、查询和分析。
-- **面评 Agent**：面向访谈材料整理、证据回看与评估校准的 Agent 工作流。
-- **薪酬分析系统**：面向统一口径薪酬比较与内部诊断的数据分析系统。
+- **薪酬分析系统**：支持市场薪酬查询、对比、可视化和内部公平性分析，保留指标定义、原始数据与计算逻辑。
+- **职级与工龄研究**：通过公司案例说明工龄不能单独解释职级或晋升速度。
+- **组织与管理研究**：围绕组织架构、岗位职能、绩效薪酬和管理实践形成专题研究。
+- **人力资源管理实战指南**：持续整理行业方法、咨询框架与实际工作中的判断和修正。
 
-**工作方法**
+**方法论思考**：先定义，再比较；保留来源、样本和计算过程；系统提供上下文，人承担判断责任。
 
-- 先定义使用场景，再确定数据与技术方案。
-- 保留原始材料、指标口径、缺失状态和复核步骤。
-- 程序负责重复处理，模型辅助分析，人员与业务结论由使用者复核。
-
-**当前方向**：经济地理、薪酬分析、组织诊断、Agent 工作流与数据产品。
+工作之外，我喜欢架子鼓、音乐、游泳，也持续关注语言、地方和区域差异。
 
 个人网站：**alanpak.hk** · LinkedIn：**in/alanpak**  
 个人邮箱：**tszhampak@icloud.com** · 学校邮箱：**alanpak@stu.pku.edu.cn**
